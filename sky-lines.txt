@@ -1,0 +1,5 @@
+# Sky lines for masking (dummy file)
+# Format: wavelength (Angstrom) intensity
+# This is a placeholder - add real sky line wavelengths if needed
+5577.0  5.0
+5892.5  3.0
